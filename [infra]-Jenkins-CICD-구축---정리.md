@@ -104,4 +104,4 @@ docker rmi -f $(docker images -f "dangling=true" -q) || true
 
 [지금 빌드] 클릭 시, 빌드 성공으로 위의 과정은 마무리하겠다.
 
-- TO-DO Github Webhook 연동으로 자동 배포하기
+ (11) Github repo -> [settings] -> webhook -> 젠킨스 url/github-webhook 입력 -> application/json 선택 후 저장
