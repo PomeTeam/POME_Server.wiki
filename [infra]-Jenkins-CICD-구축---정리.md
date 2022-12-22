@@ -105,3 +105,8 @@ docker rmi -f $(docker images -f "dangling=true" -q) || true
 [지금 빌드] 클릭 시, 빌드 성공으로 위의 과정은 마무리하겠다.
 
  (11) Github repo -> [settings] -> webhook -> 젠킨스 url/github-webhook 입력 -> application/json 선택 후 저장
+
+### CI/CD 워크 플로우
+![pome_cicd 아키텍처](https://user-images.githubusercontent.com/61505572/209145085-73980900-0628-4c21-ad40-a191a00a60fa.png)
+
+현재 프로젝트의 CI/CD 워크플로우를 담은 그림이다.
