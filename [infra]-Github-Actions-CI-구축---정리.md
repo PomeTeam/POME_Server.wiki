@@ -42,7 +42,7 @@ jobs:
         java-version: '11'
         distribution: 'temurin'
 
-      # 3) Gradle 캐싱
+      # 3) Gradle 캐싱 -> 속도 개선을 위함
     - name: Cache Gradle packages
       uses: actions/cache@v2
       with:
@@ -57,7 +57,7 @@ jobs:
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
     
-    # 5) Set for yml
+    # 5) Set for yml -> 암호화 처리 된 yml 파일을 복호화하기 위한 password 전달
     - name: Make application-secret.yml
       run: |
           cd ./src/main/resources
